@@ -1,0 +1,12 @@
+target/
+.mvn/
+*.class
+*.log
+*.jar
+*.war
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
